@@ -1,8 +1,8 @@
 # best-arcade-game-20261201-2000
 
 [![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/inv0kedynamic/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/inv0kedynamic/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/n1kaid0ush1nku/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/n1kaid0ush1nku/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 **Starlight Salvage** — pilot a salvage drone through a drifting debris field. Hold your tractor beam to pull glowing cores into your hull, dodge the pulsing mines, and chain pickups into a x5 combo. A core snatched beside a mine pays +50%, so the richest hauls are the riskiest ones. Clear every core to warp to the next, faster wave. Three hulls, no second chances.
 
